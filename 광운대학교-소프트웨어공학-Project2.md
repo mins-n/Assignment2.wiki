@@ -4,7 +4,7 @@
 
 ## filetime1(), filetime2()
 
-## sizecmp()
+## [sizecmp()](https://github.com/mins-n/Assignment2/wiki/sizecmp)
 
 ## blockcmp()
 
