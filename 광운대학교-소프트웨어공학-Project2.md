@@ -6,7 +6,7 @@
 
 ## [sizecmp()](https://github.com/mins-n/Assignment2/wiki/sizecmp)
 
-## blockcmp()
+## [blockcmp()](https://github.com/mins-n/Assignment2/wiki/blockcmp)
 
 ## datecmp()
 
