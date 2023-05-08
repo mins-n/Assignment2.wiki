@@ -3,7 +3,7 @@
 
 ## [filestat1(), filestat2() ](https://github.com/mins-n/Assignment2/wiki/filestat1(),-filestat2())
 
-## sizecmp()
+## [sizecmp()](https://github.com/mins-n/Assignment2/wiki/sizecmp)
 
 ## [blockcmp()](https://github.com/mins-n/Assignment2/wiki/blockcmp)
 
