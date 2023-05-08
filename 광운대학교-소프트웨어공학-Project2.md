@@ -10,4 +10,4 @@
 
 ## datecmp()
 
-## timecmp()
+## [timecmp()](https://github.com/mins-n/Assignment2/wiki/timecmp)
