@@ -9,6 +9,7 @@
 #include <unistd.h>
 ```
 int stat(const char *path, struct stat *buf);
+
 파일의 크기, 파일의 권한, 파일의 생성일시, 파일의 최종 변경일 등, 파일의 상태나 파일의 정보를 얻는 함수.
 stat(2) 함수는 symbolic link인 파일을 path로 넘기면 그 원본 파일의 정보를 얻는다.
 
@@ -30,11 +31,13 @@ time_t st_mtime; / time of last modification /
 time_t st_ctime; / time of last status change */
 };
 ```
+
 return 값
 ```
 0 : 정상적으로 파일의 정보를 조회하였다.
 -1 : 오류가 발생하였으며, 상세한 오류내용은 errno 전역변수에 설정된다.
 ```
+
 ### filestat 코드
 ```
 void filestat1(){
@@ -78,7 +81,8 @@ int tm_isdst; / daylight적용여부: 0:적용안됨, -값:유효하지 않음 +
 ```
 timep
 ```
-- 주로 time(2)함수의 return값이나 gettimeofday(2)의 struct timeval의 tv_sec 등으로 초 단위의 시간을 저장한 변수`
+- 주로 time(2)함수의 return값이나 gettimeofday(2)의 struct timeval의 tv_sec 등으로 
+초 단위의 시간을 저장한 변수`
 ```
 RETURN값
 ```
