@@ -7,6 +7,6 @@
 
 ## [blockcmp()](https://github.com/mins-n/Assignment2/wiki/blockcmp)
 
-## datecmp()
+## [datecmp()](https://github.com/mins-n/Assignment2/wiki/datecmp)
 
 ## [timecmp()](https://github.com/mins-n/Assignment2/wiki/timecmp)
