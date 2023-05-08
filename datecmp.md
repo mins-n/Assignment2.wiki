@@ -8,10 +8,5 @@ text1과 text2 두 파일의 month와 date를 비교한다. 결과를 printf를 
 ## 결과 예시
 ```
 date compare
-same date
-```
-
-```
-date compare
 text1 is early
 ```
