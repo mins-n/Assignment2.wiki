@@ -1,4 +1,4 @@
-### localtime()
+## localtime()
 ```
 #include <time.h>
 struct tm *localtime(const time_t *timep);
@@ -31,7 +31,7 @@ NOT NULL
 NULL
 - 오류가 발생
 ```
-### filetime 코드
+## filetime 코드
 ```
 void filetime1(){
     time1 = *localtime(&stat1.st_mtime);
