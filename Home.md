@@ -13,7 +13,7 @@ int stat(const char *path, struct stat *buf);
 파일의 크기, 파일의 권한, 파일의 생성일시, 파일의 최종 변경일 등, 파일의 상태나 파일의 정보를 얻는 함수.
 stat(2) 함수는 symbolic link인 파일을 path로 넘기면 그 원본 파일의 정보를 얻는다.
 
-구조체 stat
+구조체 stat의 구조
 ```
 struct stat {
 dev_t st_dev; /* ID of device containing file /
@@ -65,7 +65,7 @@ struct tm *localtime(const time_t *timep);
 ```
 localtime(3)함수는 time_t type의 시간을 지역 시간(locale정보)의 struct tm type으로 변환하는 함수이다. time_t type은 주로 time(2)함수를 이용하여 얻습니다.
 
-struct tm 구조체는 아래와 같은 구조입니다.
+구조체 struct tm의 구조 
 ```
 struct tm {
 int tm_sec; /* 초: 0 ~ 59,(60,61윤초)/
