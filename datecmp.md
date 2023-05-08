@@ -2,6 +2,9 @@
 text1, text2 두 파일의 수정 날짜(월, 일)를 비교하는 함수
 
 ## 코드
+void datecmp(){
+    printf("date compare\n");
+
     // 연도 비교
     if (time1.tm_year < time2.tm_year) printf("text1 is early\n\n");
     else if(time1.tm_year > time2.tm_year) printf("text2 is early\n\n");
