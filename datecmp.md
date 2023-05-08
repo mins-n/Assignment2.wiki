@@ -2,6 +2,7 @@
 text1, text2 두 파일의 수정 날짜(월, 일)를 비교하는 함수
 
 ## 코드
+
 void datecmp(){
     printf("date compare\n");
 
