@@ -1,4 +1,4 @@
-### stat()
+## stat()
 ```
 #include <sys/types.h>
 #include <sys/stat.h>
@@ -34,7 +34,7 @@ return 값
 -1 : 오류가 발생하였으며, 상세한 오류내용은 errno 전역변수에 설정된다.
 ```
 
-### filestat 코드
+## filestat 코드
 ```
 void filestat1(){
     const char* File1 = "text1";
