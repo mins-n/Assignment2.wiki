@@ -12,8 +12,10 @@ text1 is bigger
 
 ## 코드
 ```
-printf("block compare\n");
-if (stat1.st_blocks > stat2.st_blocks) printf("text1 is bigger\n\n");
-else if (stat1.st_blocks < stat2.st_blocks) printf("text2 is bigger\n\n");
-else printf("sizes are equal\n\n");
+void blockcmp(){
+    printf("block compare\n");
+    if (stat1.st_blocks > stat2.st_blocks) printf("text1 is bigger\n\n");
+    else if (stat1.st_blocks < stat2.st_blocks) printf("text2 is bigger\n\n");
+    else printf("sizes are equal\n\n");
+}
 ```
